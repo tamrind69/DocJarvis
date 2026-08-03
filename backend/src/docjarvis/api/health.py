@@ -1,8 +1,9 @@
-from docjarvis.api import get_status
 from fastapi import APIRouter
 
 from docjarvis.schemas.health import HealthResponse
 from docjarvis.services.health import check_health
+
+
 router = APIRouter()
 
 
