@@ -7,7 +7,10 @@ wheels/
 *.egg-info
 
 # Virtual environments
-.venv
+.venv/
 
-# Uploaded documents
+# Frontend dependencies
+node_modules/
+
+# Uploaded documents / runtime data
 storage/
